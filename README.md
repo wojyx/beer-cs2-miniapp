@@ -1,0 +1,1 @@
+# beer-cs2-miniapp
